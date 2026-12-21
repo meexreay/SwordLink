@@ -1,0 +1,40 @@
+password: "J7F(3F%*@9fka"
+velocity_port: 10000
+port: 10001
+
+reusable_potions:
+  strength:
+    potion_type: strength
+    potion_duration: 600
+    potion_amplifier: 0
+    name: "&cМногоразовое зелье силы"
+    lore:
+      - "&7Можно использовать 5 раз!"
+  speed:
+    potion_type: speed
+    potion_duration: 600
+    potion_amplifier: 1
+    name: "&cМногоразовое зелье скорости"
+    lore:
+      - "&7Можно использовать 5 раз!"
+  night_vision:
+    potion_type: night_vision
+    potion_duration: 600
+    potion_amplifier: 1
+    name: "&cМногоразовое зелье ночного зрения"
+    lore:
+      - "&7Можно использовать 5 раз!"
+  health:
+    potion_type: instant_health
+    potion_duration: 20
+    potion_amplifier: 0
+    name: "&cМногоразовое зелье здоровья"
+    lore:
+      - "&7Можно использовать 5 раз!"
+  fire_resistance:
+    potion_type: fire_resistance
+    potion_duration: 600
+    potion_amplifier: 1
+    name: "&cМногоразовое зелье огнестойкости"
+    lore:
+      - "&7Можно использовать 5 раз!"

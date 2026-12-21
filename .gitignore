@@ -1,0 +1,39 @@
+# --- Gradle ---
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- IntelliJ IDEA ---
+# Локальные/пользовательские файлы. Общие настройки проекта (.idea/*.xml,
+# .idea/modules/) остаются отслеживаеми.
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.idea/usage/
+.idea/inspection/
+.idea/dataSources.xml
+.idea/dataSources.local.xml
+.idea/sqlDataSources.xml
+.idea/dynamic.xml
+out/
+*.iml
+*.ipr
+*.iws
+
+# --- Прочие редакторы / IDE ---
+.vscode/
+.classpath
+.project
+.settings/
+
+# --- ОС ---
+.DS_Store
+Thumbs.db
+
+# --- Логи и локальные данные ---
+*.log
+logs/
+run/
+*.db
+*.sqlite
+*.sqlite3

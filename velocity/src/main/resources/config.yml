@@ -1,0 +1,7 @@
+password: "J7F(3F%*@9fka"
+port: 10000
+
+ports:
+  roleplay-1: 10001
+  rpg-1: 10002
+  resources-1: 10003
